@@ -1,0 +1,806 @@
+2026-04-01 11:22:16 | INFO    | ======================================================================
+2026-04-01 11:22:16 | INFO    | PAL PIPELINE AUDIT
+2026-04-01 11:22:16 | INFO    | ======================================================================
+2026-04-01 11:22:16 | INFO    | Loading data from all pipeline stages…
+2026-04-01 11:22:17 | INFO    | Loading parquet (may take a moment)…
+2026-04-01 11:23:06 | INFO    | 
+2026-04-01 11:23:06 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 11:23:06 | INFO    |   STAGE COUNTS
+2026-04-01 11:23:06 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 11:23:06 | INFO    |   Stage                                Count     / 295
+2026-04-01 11:23:06 | INFO    |   ─────────────────────────────────── ──────  ────────
+2026-04-01 11:23:06 | INFO    |   1. Excel source models                 295
+2026-04-01 11:23:06 | INFO    |   2a. Scraper — done                     255  (86.4%)
+2026-04-01 11:23:06 | INFO    |   2b. Scraper — error                     22  (7.5%)
+2026-04-01 11:23:06 | INFO    |   2c. Scraper — never attempted           18  (6.1%)
+2026-04-01 11:23:06 | INFO    |   3.  Downloads — models with files      239  (81.0%)
+2026-04-01 11:23:06 | INFO    |   3.  Downloads — total xlsx files      1508
+2026-04-01 11:23:06 | INFO    |   4.  Parquet — models present           238  (80.7%)
+2026-04-01 11:23:06 | INFO    |   4.  Parquet — total rows            10,038,751
+2026-04-01 11:23:06 | INFO    | 
+2026-04-01 11:23:06 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 11:23:06 | INFO    |   GAP: Never attempted (in Excel, not in progress.csv)
+2026-04-01 11:23:06 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 11:23:06 | INFO    |   NEVER    BR380JG-1
+2026-04-01 11:23:06 | INFO    |   NEVER    D275AX-5
+2026-04-01 11:23:06 | INFO    |   NEVER    D61EX-15
+2026-04-01 11:23:06 | INFO    |   NEVER    D65EX-15
+2026-04-01 11:23:06 | INFO    |   NEVER    D65PX-15
+2026-04-01 11:23:06 | INFO    |   NEVER    D65WX-15
+2026-04-01 11:23:06 | INFO    |   NEVER    D85EX-15
+2026-04-01 11:23:06 | INFO    |   NEVER    D85PX-15
+2026-04-01 11:23:06 | INFO    |   NEVER    GD655-3
+2026-04-01 11:23:06 | INFO    |   NEVER    GD675-3
+2026-04-01 11:23:06 | INFO    |   NEVER    HD1500-8
+2026-04-01 11:23:06 | INFO    |   NEVER    PC228USLC-3
+2026-04-01 11:23:06 | INFO    |   NEVER    PC3000-6
+2026-04-01 11:23:06 | INFO    |   NEVER    PC300HD-7
+2026-04-01 11:23:06 | INFO    |   NEVER    PC300LL-7
+2026-04-01 11:23:06 | INFO    |   NEVER    PC350LL-7
+2026-04-01 11:23:06 | INFO    |   NEVER    PC650LC-8
+2026-04-01 11:23:06 | INFO    |   NEVER    PC7000-6
+2026-04-01 11:23:06 | INFO    | 
+2026-04-01 11:23:06 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 11:23:06 | INFO    |   GAP: Scraper errors (status = error in progress.csv)
+2026-04-01 11:23:06 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 11:23:06 | INFO    |   ERROR    D155AX-5A                            NO FILES  |  NOT in parquet
+2026-04-01 11:23:06 | INFO    |   ERROR    D31EX-21A                            NO FILES  |  NOT in parquet
+2026-04-01 11:23:06 | INFO    |   ERROR    D39PX-21A                            NO FILES  |  NOT in parquet
+2026-04-01 11:23:06 | INFO    |   ERROR    D41P-6C                              NO FILES  |  NOT in parquet
+2026-04-01 11:23:06 | INFO    |   ERROR    D71EXI-24                            NO FILES  |  NOT in parquet
+2026-04-01 11:23:06 | INFO    |   ERROR    D71PXI-24                            NO FILES  |  NOT in parquet
+2026-04-01 11:23:06 | INFO    |   ERROR    HM350-1L                             NO FILES  |  NOT in parquet
+2026-04-01 11:23:06 | INFO    |   ERROR    PC200LC-7L                           NO FILES  |  NOT in parquet
+2026-04-01 11:23:06 | INFO    |   ERROR    PC228USLC-11                         NO FILES  |  NOT in parquet
+2026-04-01 11:23:06 | INFO    |   ERROR    PC228USLC-3N                         NO FILES  |  NOT in parquet
+2026-04-01 11:23:06 | INFO    |   ERROR    PC228USLC-3N0                        NO FILES  |  NOT in parquet
+2026-04-01 11:23:06 | INFO    |   ERROR    PC290LC-8                            NO FILES  |  NOT in parquet
+2026-04-01 11:23:06 | INFO    |   ERROR    PC3000-11                            NO FILES  |  NOT in parquet
+2026-04-01 11:23:06 | INFO    |   ERROR    PC5500-6A                            NO FILES  |  NOT in parquet
+2026-04-01 11:23:07 | INFO    |   ERROR    PC7000E-6                            NO FILES  |  NOT in parquet
+2026-04-01 11:23:07 | INFO    |   ERROR    PC8000-11                            NO FILES  |  NOT in parquet
+2026-04-01 11:23:07 | INFO    |   ERROR    PC8000E-11                           NO FILES  |  NOT in parquet
+2026-04-01 11:23:07 | INFO    |   ERROR    PC88MR-11                            NO FILES  |  NOT in parquet
+2026-04-01 11:23:07 | INFO    |   ERROR    SK815-5N                             NO FILES  |  NOT in parquet
+2026-04-01 11:23:07 | INFO    |   ERROR    WA100M-3                             NO FILES  |  NOT in parquet
+2026-04-01 11:23:07 | INFO    |   ERROR    WA600-3A                             NO FILES  |  NOT in parquet
+2026-04-01 11:23:07 | INFO    |   ERROR    WA75-3H                              NO FILES  |  NOT in parquet
+2026-04-01 11:23:07 | INFO    | 
+2026-04-01 11:23:07 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 11:23:07 | INFO    |   GAP: Marked done but no download files found on disk
+2026-04-01 11:23:07 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 11:23:07 | INFO    |   MISSING  D31PX-22
+2026-04-01 11:23:07 | INFO    |   MISSING  D85PXI-18
+2026-04-01 11:23:07 | INFO    |   MISSING  HB365LC-3
+2026-04-01 11:23:07 | INFO    |   MISSING  HD325-7
+2026-04-01 11:23:07 | INFO    |   MISSING  HD465-8
+2026-04-01 11:23:07 | INFO    |   MISSING  HD605-8
+2026-04-01 11:23:07 | INFO    |   MISSING  HM300-1
+2026-04-01 11:23:07 | INFO    |   MISSING  HM400-1
+2026-04-01 11:23:07 | INFO    |   MISSING  PC1250-8
+2026-04-01 11:23:07 | INFO    |   MISSING  PC210LCI-10
+2026-04-01 11:23:07 | INFO    |   MISSING  PC220LL-8
+2026-04-01 11:23:07 | INFO    |   MISSING  PC228USLC-8
+2026-04-01 11:23:07 | INFO    |   MISSING  PC230F-11
+2026-04-01 11:23:07 | INFO    |   MISSING  PC7000-11
+2026-04-01 11:23:07 | INFO    |   MISSING  PC78US-10
+2026-04-01 11:23:07 | INFO    |   MISSING  WA1200-6
+2026-04-01 11:23:07 | INFO    | 
+2026-04-01 11:23:07 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 11:23:07 | INFO    |   GAP: Files on disk but not converted to parquet
+2026-04-01 11:23:07 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 11:23:07 | INFO    |   NOT CONVERTED  GD955-7                              (2 files)
+2026-04-01 11:23:07 | INFO    | 
+2026-04-01 11:23:07 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 11:23:07 | INFO    |   INFO: Models in progress.csv but no longer in Excel source
+2026-04-01 11:23:07 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 11:23:07 | INFO    |   STALE    BR380JG-1E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    D275AX-5E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    D475A-5E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    D61EX-15E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    D61PX-15E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    D65EX-15E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    D65PX-15E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    D65WX-15E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    D85EX-15E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    D85PX-15E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    GD655-3E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    GD675-3E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    HD1500-8E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    HD465-7E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    HD605-7E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    PC160LC-7E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    PC2000-11E0  (status: error)
+2026-04-01 11:23:07 | INFO    |   STALE    PC228USLC-3E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    PC3000-6E0  (status: error)
+2026-04-01 11:23:07 | INFO    |   STALE    PC300HD-7E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    PC300LC-7E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    PC300LL-7E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    PC308USLC-3E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    PC350LL-7E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    PC400LC-7E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    PC650LC-8E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    PC7000-6E0  (status: error)
+2026-04-01 11:23:07 | INFO    |   STALE    PC800LC-8E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    WA800-3E0  (status: done)
+2026-04-01 11:23:07 | INFO    |   STALE    WA900-3E0  (status: done)
+2026-04-01 11:23:07 | INFO    | 
+2026-04-01 11:23:07 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 11:23:07 | INFO    |   FULL MODEL STATUS TABLE
+2026-04-01 11:23:07 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 11:23:07 | INFO    |   Model                               Scraper    Files     Parquet     PQ Rows
+2026-04-01 11:23:07 | INFO    |   ─────────────────────────────────── ────────── ─────  ──────────  ──────────
+2026-04-01 11:23:07 | INFO    |   730E-10                             DONE           1         YES       6,527
+2026-04-01 11:23:07 | INFO    |   730E-7                              DONE           1         YES       3,930
+2026-04-01 11:23:07 | INFO    |   730E-8                              DONE          11         YES      11,650
+2026-04-01 11:23:07 | INFO    |   830E-17                             DONE          90         YES     543,409
+2026-04-01 11:23:07 | INFO    |   830E-1AC                            DONE         544         YES   1,951,212
+2026-04-01 11:23:07 | INFO    |   830E-5                              DONE           1         YES       7,310
+2026-04-01 11:23:07 | INFO    |   930E-3                              DONE         105         YES     415,944
+2026-04-01 11:23:07 | INFO    |   930E-4                              DONE         282         YES   1,468,656
+2026-04-01 11:23:07 | INFO    |   930E-4AT                            DONE          12         YES      53,319
+2026-04-01 11:23:07 | INFO    |   930E-5                              DONE           6         YES      43,788
+2026-04-01 11:23:07 | INFO    |   930E-5AT                            DONE           1         YES       7,983
+2026-04-01 11:23:07 | INFO    |   930E-5SE                            DONE           4         YES      29,694
+2026-04-01 11:23:07 | INFO    |   980E-4                              DONE          19         YES      65,284
+2026-04-01 11:23:07 | INFO    |   980E-4AT                            DONE           2         YES       9,356
+2026-04-01 11:23:07 | INFO    |   980E-5                              DONE           3         YES      22,966
+2026-04-01 11:23:07 | INFO    |   980E-5AT                            DONE           1         YES       8,167
+2026-04-01 11:23:07 | INFO    |   BR380JG-1                           NEVER          0           —           —
+2026-04-01 11:23:07 | INFO    |   BR580JG-1                           DONE           1         YES       8,035
+2026-04-01 11:23:07 | INFO    |   CD110R-2                            DONE           1         YES       3,585
+2026-04-01 11:23:07 | INFO    |   CD60R-1A                            DONE           1         YES       2,113
+2026-04-01 11:23:07 | INFO    |   CK35-1                              DONE           1         YES       2,465
+2026-04-01 11:23:07 | INFO    |   D155AX-5A                           ERROR          0           —           —
+2026-04-01 11:23:07 | INFO    |   D155AX-6                            DONE           4         YES      78,589
+2026-04-01 11:23:08 | INFO    |   D155AX-7                            DONE           1         YES      33,428
+2026-04-01 11:23:08 | INFO    |   D155AX-8                            DONE           1         YES      49,601
+2026-04-01 11:23:08 | INFO    |   D155AXI-8                           DONE           1         YES      23,216
+2026-04-01 11:23:08 | INFO    |   D155CX-8                            DONE           1         YES      13,451
+2026-04-01 11:23:08 | INFO    |   D155PX-8                            DONE           1         YES      17,518
+2026-04-01 11:23:08 | INFO    |   D275AX-5                            NEVER          0           —           —
+2026-04-01 11:23:08 | INFO    |   D31EX-21A                           ERROR          0           —           —
+2026-04-01 11:23:08 | INFO    |   D31PX-22                            DONE           0           —           —
+2026-04-01 11:23:08 | INFO    |   D375A-5                             DONE           3         YES      23,782
+2026-04-01 11:23:08 | INFO    |   D375A-6                             DONE           2         YES      75,988
+2026-04-01 11:23:08 | INFO    |   D375A-8                             DONE           1         YES      32,350
+2026-04-01 11:23:08 | INFO    |   D37PX-21                            DONE           2         YES       9,798
+2026-04-01 11:23:08 | INFO    |   D37PX-22                            DONE           2         YES      26,901
+2026-04-01 11:23:08 | INFO    |   D37PX-23                            DONE           1         YES      13,617
+2026-04-01 11:23:08 | INFO    |   D37PX-24                            DONE           1         YES      15,960
+2026-04-01 11:23:08 | INFO    |   D39EX-24                            DONE           1         YES      11,653
+2026-04-01 11:23:08 | INFO    |   D39PX-21                            DONE           2         YES       9,489
+2026-04-01 11:23:08 | INFO    |   D39PX-21A                           ERROR          0           —           —
+2026-04-01 11:23:08 | INFO    |   D39PX-22                            DONE           2         YES      19,922
+2026-04-01 11:23:08 | INFO    |   D39PX-23                            DONE           1         YES       8,531
+2026-04-01 11:23:08 | INFO    |   D39PX-24                            DONE           1         YES      11,609
+2026-04-01 11:23:08 | INFO    |   D39PXI-23                           DONE           1         YES       8,681
+2026-04-01 11:23:08 | INFO    |   D39PXI-24                           DONE           1         YES       8,093
+2026-04-01 11:23:08 | INFO    |   D41E-6                              DONE           3         YES      15,514
+2026-04-01 11:23:08 | INFO    |   D41P-6                              DONE           3         YES      16,582
+2026-04-01 11:23:08 | INFO    |   D41P-6C                             ERROR          0           —           —
+2026-04-01 11:23:08 | INFO    |   D475A-5                             DONE           2         YES      17,755
+2026-04-01 11:23:08 | INFO    |   D475A-8                             DONE           1         YES      20,508
+2026-04-01 11:23:08 | INFO    |   D51EX-22                            DONE           1         YES       7,894
+2026-04-01 11:23:08 | INFO    |   D51EXI-22                           DONE           1         YES       5,163
+2026-04-01 11:23:08 | INFO    |   D51PX-22                            DONE           1         YES       7,895
+2026-04-01 11:23:08 | INFO    |   D51PX-24                            DONE           2         YES      18,437
+2026-04-01 11:23:08 | INFO    |   D51PXI-22                           DONE           1         YES       5,164
+2026-04-01 11:23:08 | INFO    |   D51PXI-24                           DONE           2         YES      16,330
+2026-04-01 11:23:08 | INFO    |   D61EX-15                            NEVER          0           —           —
+2026-04-01 11:23:08 | INFO    |   D61EX-23                            DONE           1         YES      14,314
+2026-04-01 11:23:08 | INFO    |   D61EXI-23                           DONE           1         YES      14,022
+2026-04-01 11:23:08 | INFO    |   D61PX-15                            DONE           1         YES      10,613
+2026-04-01 11:23:08 | INFO    |   D61PX-23                            DONE           1         YES      13,490
+2026-04-01 11:23:08 | INFO    |   D61PX-24                            DONE           1         YES      15,761
+2026-04-01 11:23:08 | INFO    |   D61PXI-23                           DONE           1         YES      14,011
+2026-04-01 11:23:08 | INFO    |   D61PXI-24                           DONE           2         YES      20,268
+2026-04-01 11:23:08 | INFO    |   D65EX-15                            NEVER          0           —           —
+2026-04-01 11:23:08 | INFO    |   D65EX-16                            DONE           2         YES      48,907
+2026-04-01 11:23:08 | INFO    |   D65EX-17                            DONE           1         YES      26,931
+2026-04-01 11:23:08 | INFO    |   D65EX-18                            DONE           1         YES      69,806
+2026-04-01 11:23:08 | INFO    |   D65PX-15                            NEVER          0           —           —
+2026-04-01 11:23:08 | INFO    |   D65PX-16                            DONE           1         YES      37,229
+2026-04-01 11:23:08 | INFO    |   D65PX-17                            DONE           1         YES      22,618
+2026-04-01 11:23:08 | INFO    |   D65PX-18                            DONE           1         YES      64,443
+2026-04-01 11:23:08 | INFO    |   D65PXI-18                           DONE           1         YES      38,527
+2026-04-01 11:23:08 | INFO    |   D65WX-15                            NEVER          0           —           —
+2026-04-01 11:23:08 | INFO    |   D65WX-16                            DONE           1         YES      34,544
+2026-04-01 11:23:08 | INFO    |   D65WX-17                            DONE           1         YES      22,634
+2026-04-01 11:23:08 | INFO    |   D65WX-18                            DONE           1         YES      57,047
+2026-04-01 11:23:08 | INFO    |   D71EX-24                            DONE           3         YES       7,362
+2026-04-01 11:23:08 | INFO    |   D71EXI-24                           ERROR          0           —           —
+2026-04-01 11:23:08 | INFO    |   D71PX-24                            DONE           3         YES      27,902
+2026-04-01 11:23:08 | INFO    |   D71PXI-24                           ERROR          0           —           —
+2026-04-01 11:23:08 | INFO    |   D85EX-15                            NEVER          0           —           —
+2026-04-01 11:23:08 | INFO    |   D85EX-18                            DONE           1         YES      30,716
+2026-04-01 11:23:08 | INFO    |   D85EXI-18                           DONE           1         YES      21,746
+2026-04-01 11:23:08 | INFO    |   D85PX-15                            NEVER          0           —           —
+2026-04-01 11:23:08 | INFO    |   D85PX-18                            DONE           1         YES      19,232
+2026-04-01 11:23:08 | INFO    |   D85PXI-18                           DONE           0           —           —
+2026-04-01 11:23:08 | INFO    |   GD655-3                             NEVER          0           —           —
+2026-04-01 11:23:08 | INFO    |   GD655-3C                            DONE           2         YES      15,422
+2026-04-01 11:23:08 | INFO    |   GD655-5                             DONE           1         YES      35,237
+2026-04-01 11:23:08 | INFO    |   GD655-6                             DONE           1         YES      10,415
+2026-04-01 11:23:08 | INFO    |   GD655-7                             DONE           1         YES      10,997
+2026-04-01 11:23:08 | INFO    |   GD675-3                             NEVER          0           —           —
+2026-04-01 11:23:08 | INFO    |   GD955-7                             DONE           2           —           —
+2026-04-01 11:23:08 | INFO    |   HB215LC-1                           DONE           2         YES      28,352
+2026-04-01 11:23:08 | INFO    |   HB365LC-3                           DONE           0           —           —
+2026-04-01 11:23:08 | INFO    |   HD1500-7                            DONE           7         YES      40,976
+2026-04-01 11:23:08 | INFO    |   HD1500-8                            NEVER          0           —           —
+2026-04-01 11:23:08 | INFO    |   HD325-7                             DONE           0           —           —
+2026-04-01 11:23:08 | INFO    |   HD325-8                             DONE           1         YES      20,594
+2026-04-01 11:23:08 | INFO    |   HD405-7                             DONE           1         YES      10,908
+2026-04-01 11:23:08 | INFO    |   HD465-7                             DONE           3         YES      21,090
+2026-04-01 11:23:08 | INFO    |   HD465-8                             DONE           0           —           —
+2026-04-01 11:23:08 | INFO    |   HD605-7                             DONE           1         YES      10,566
+2026-04-01 11:23:08 | INFO    |   HD605-8                             DONE           0           —           —
+2026-04-01 11:23:08 | INFO    |   HD785-7                             DONE          10         YES     269,979
+2026-04-01 11:23:08 | INFO    |   HD785-8                             DONE           1         YES      28,322
+2026-04-01 11:23:08 | INFO    |   HM300-1                             DONE           0           —           —
+2026-04-01 11:23:08 | INFO    |   HM300-2                             DONE           4         YES      56,327
+2026-04-01 11:23:08 | INFO    |   HM300-3                             DONE           1         YES      22,104
+2026-04-01 11:23:08 | INFO    |   HM300-5                             DONE           1         YES      21,797
+2026-04-01 11:23:08 | INFO    |   HM350-1L                            ERROR          0           —           —
+2026-04-01 11:23:09 | INFO    |   HM350-2                             DONE           3         YES      49,462
+2026-04-01 11:23:09 | INFO    |   HM400-1                             DONE           0           —           —
+2026-04-01 11:23:09 | INFO    |   HM400-2                             DONE           4         YES      69,571
+2026-04-01 11:23:09 | INFO    |   HM400-3                             DONE           1         YES      24,202
+2026-04-01 11:23:09 | INFO    |   HM400-5                             DONE           1         YES      21,438
+2026-04-01 11:23:09 | INFO    |   PC1250-11                           DONE           1         YES      22,860
+2026-04-01 11:23:09 | INFO    |   PC1250-7                            DONE           1         YES      13,767
+2026-04-01 11:23:09 | INFO    |   PC1250-8                            DONE           0           —           —
+2026-04-01 11:23:09 | INFO    |   PC1250LC-11                         DONE           1         YES      13,993
+2026-04-01 11:23:09 | INFO    |   PC1250LC-7                          DONE           1         YES       9,247
+2026-04-01 11:23:09 | INFO    |   PC1250LC-8                          DONE           2         YES      29,730
+2026-04-01 11:23:09 | INFO    |   PC130-11                            DONE           1         YES      12,627
+2026-04-01 11:23:09 | INFO    |   PC130-7K                            DONE           1         YES       5,718
+2026-04-01 11:23:09 | INFO    |   PC130-8                             DONE           2         YES      43,633
+2026-04-01 11:23:09 | INFO    |   PC130LC-11                          DONE           1         YES           1
+2026-04-01 11:23:09 | INFO    |   PC138US-10                          DONE           3         YES       9,220
+2026-04-01 11:23:09 | INFO    |   PC138USLC-10                        DONE           1         YES       9,344
+2026-04-01 11:23:09 | INFO    |   PC138USLC-11                        DONE           2         YES      35,537
+2026-04-01 11:23:09 | INFO    |   PC138USLC-2                         DONE           2         YES      13,241
+2026-04-01 11:23:09 | INFO    |   PC138USLC-8                         DONE           4         YES      17,351
+2026-04-01 11:23:09 | INFO    |   PC158USLC-2                         DONE           1         YES       4,477
+2026-04-01 11:23:09 | INFO    |   PC160LC-7                           DONE           3         YES      13,291
+2026-04-01 11:23:09 | INFO    |   PC160LC-8                           DONE           4         YES      38,029
+2026-04-01 11:23:09 | INFO    |   PC170LC-10                          DONE           1         YES      13,748
+2026-04-01 11:23:09 | INFO    |   PC170LC-11                          DONE           1         YES      11,290
+2026-04-01 11:23:09 | INFO    |   PC1800-6                            DONE           4         YES      28,087
+2026-04-01 11:23:09 | INFO    |   PC18MR-3                            DONE           1         YES       8,991
+2026-04-01 11:23:09 | INFO    |   PC2000-11                           DONE           1         YES      17,310
+2026-04-01 11:23:09 | INFO    |   PC2000-8                            DONE           3         YES     146,295
+2026-04-01 11:23:09 | INFO    |   PC200LC-7                           DONE           3         YES      26,415
+2026-04-01 11:23:09 | INFO    |   PC200LC-7L                          ERROR          0           —           —
+2026-04-01 11:23:09 | INFO    |   PC200LC-8                           DONE           7         YES     115,049
+2026-04-01 11:23:09 | INFO    |   PC200LL-8                           DONE           1         YES       4,787
+2026-04-01 11:23:09 | INFO    |   PC210LC-10                          DONE           2         YES      28,970
+2026-04-01 11:23:09 | INFO    |   PC210LC-11                          DONE           3         YES      17,011
+2026-04-01 11:23:09 | INFO    |   PC210LCI-10                         DONE           0           —           —
+2026-04-01 11:23:09 | INFO    |   PC210LCI-11                         DONE           1         YES      15,497
+2026-04-01 11:23:09 | INFO    |   PC210LL-10                          DONE           1         YES       3,105
+2026-04-01 11:23:09 | INFO    |   PC220LC-12                          DONE           3         YES      17,299
+2026-04-01 11:23:09 | INFO    |   PC220LC-7                           DONE           1         YES      15,132
+2026-04-01 11:23:09 | INFO    |   PC220LC-7L                          DONE           1         YES       5,228
+2026-04-01 11:23:09 | INFO    |   PC220LC-8                           DONE           4         YES      29,547
+2026-04-01 11:23:09 | INFO    |   PC220LCI-12                         DONE           1         YES       5,825
+2026-04-01 11:23:09 | INFO    |   PC220LL-8                           DONE           0           —           —
+2026-04-01 11:23:09 | INFO    |   PC228USLC-10                        DONE           1         YES       9,639
+2026-04-01 11:23:09 | INFO    |   PC228USLC-11                        ERROR          0           —           —
+2026-04-01 11:23:09 | INFO    |   PC228USLC-3                         NEVER          0           —           —
+2026-04-01 11:23:09 | INFO    |   PC228USLC-3N                        ERROR          0           —           —
+2026-04-01 11:23:09 | INFO    |   PC228USLC-3N0                       ERROR          0           —           —
+2026-04-01 11:23:09 | INFO    |   PC228USLC-8                         DONE           0           —           —
+2026-04-01 11:23:09 | INFO    |   PC230F-11                           DONE           0           —           —
+2026-04-01 11:23:09 | INFO    |   PC238USLC-11                        DONE           1         YES       9,444
+2026-04-01 11:23:09 | INFO    |   PC240LC-10                          DONE           2         YES      13,774
+2026-04-01 11:23:09 | INFO    |   PC240LC-11                          DONE           2         YES      17,052
+2026-04-01 11:23:09 | INFO    |   PC240LL-10                          DONE           1         YES       5,710
+2026-04-01 11:23:09 | INFO    |   PC270LC-7L                          DONE           1         YES       4,746
+2026-04-01 11:23:09 | INFO    |   PC270LC-8                           DONE           1         YES      10,946
+2026-04-01 11:23:09 | INFO    |   PC27MR-2                            DONE           1         YES       5,789
+2026-04-01 11:23:09 | INFO    |   PC27MR-3                            DONE           2         YES      17,160
+2026-04-01 11:23:09 | INFO    |   PC290LC-10                          DONE           2         YES      12,637
+2026-04-01 11:23:09 | INFO    |   PC290LC-11                          DONE           3         YES      17,518
+2026-04-01 11:23:09 | INFO    |   PC290LC-8                           ERROR          0           —           —
+2026-04-01 11:23:09 | INFO    |   PC290LCI-11                         DONE           2         YES      23,924
+2026-04-01 11:23:09 | INFO    |   PC290LL-11                          DONE           1         YES       6,920
+2026-04-01 11:23:09 | INFO    |   PC3000-11                           ERROR          0           —           —
+2026-04-01 11:23:09 | INFO    |   PC3000-6                            NEVER          0           —           —
+2026-04-01 11:23:09 | INFO    |   PC300HD-7                           NEVER          0           —           —
+2026-04-01 11:23:09 | INFO    |   PC300HD-8                           DONE           1         YES      10,010
+2026-04-01 11:23:09 | INFO    |   PC300LC-7                           DONE           3         YES      18,617
+2026-04-01 11:23:09 | INFO    |   PC300LC-7L                          DONE           1         YES       6,633
+2026-04-01 11:23:09 | INFO    |   PC300LC-8                           DONE           2         YES      55,605
+2026-04-01 11:23:09 | INFO    |   PC300LL-7                           NEVER          0           —           —
+2026-04-01 11:23:09 | INFO    |   PC308USLC-3                         DONE           1         YES       2,926
+2026-04-01 11:23:09 | INFO    |   PC350HD-8                           DONE           1         YES       5,455
+2026-04-01 11:23:09 | INFO    |   PC350LC-8                           DONE           5         YES      37,691
+2026-04-01 11:23:09 | INFO    |   PC350LL-7                           NEVER          0           —           —
+2026-04-01 11:23:09 | INFO    |   PC35MR-2                            DONE           4         YES      12,985
+2026-04-01 11:23:09 | INFO    |   PC35MR-3                            DONE           2         YES      52,081
+2026-04-01 11:23:09 | INFO    |   PC360LC-10                          DONE           4         YES      24,832
+2026-04-01 11:23:09 | INFO    |   PC360LC-11                          DONE           2         YES      18,991
+2026-04-01 11:23:09 | INFO    |   PC360LCI-11                         DONE           2         YES      31,801
+2026-04-01 11:23:09 | INFO    |   PC390LC-10                          DONE           1         YES       6,726
+2026-04-01 11:23:09 | INFO    |   PC390LC-11                          DONE           1         YES       7,068
+2026-04-01 11:23:09 | INFO    |   PC390LCI-11                         DONE           1         YES       6,810
+2026-04-01 11:23:09 | INFO    |   PC390LL-10                          DONE           1         YES       5,658
+2026-04-01 11:23:09 | INFO    |   PC4000-11                           DONE           1         YES       3,383
+2026-04-01 11:23:09 | INFO    |   PC400LC-7                           DONE           3         YES      22,204
+2026-04-01 11:23:09 | INFO    |   PC400LC-7L                          DONE           1         YES       5,187
+2026-04-01 11:23:09 | INFO    |   PC400LC-8                           DONE           1         YES      11,408
+2026-04-01 11:23:09 | INFO    |   PC450LC-8                           DONE           4         YES      88,765
+2026-04-01 11:23:09 | INFO    |   PC45MR-3                            DONE           1         YES      33,392
+2026-04-01 11:23:09 | INFO    |   PC490LC-10                          DONE           2         YES      16,010
+2026-04-01 11:23:09 | INFO    |   PC490LC-11                          DONE           2         YES      18,871
+2026-04-01 11:23:09 | INFO    |   PC490LCI-11                         DONE           2         YES      26,350
+2026-04-01 11:23:09 | INFO    |   PC50MR-2                            DONE           2         YES      10,518
+2026-04-01 11:23:10 | INFO    |   PC5500-6                            DONE          11         YES      31,043
+2026-04-01 11:23:10 | INFO    |   PC5500-6A                           ERROR          0           —           —
+2026-04-01 11:23:10 | INFO    |   PC55MR-3                            DONE           2         YES      38,889
+2026-04-01 11:23:10 | INFO    |   PC55MR-5                            DONE           1         YES      18,233
+2026-04-01 11:23:10 | INFO    |   PC600LC-8                           DONE           5         YES      29,299
+2026-04-01 11:23:10 | INFO    |   PC650LC-11                          DONE           1         YES      18,254
+2026-04-01 11:23:10 | INFO    |   PC650LC-8                           NEVER          0           —           —
+2026-04-01 11:23:10 | INFO    |   PC7000-11                           DONE           0           —           —
+2026-04-01 11:23:10 | INFO    |   PC7000-6                            NEVER          0           —           —
+2026-04-01 11:23:10 | INFO    |   PC7000E-6                           ERROR          0           —           —
+2026-04-01 11:23:10 | INFO    |   PC750LC-7                           DONE           2         YES      14,353
+2026-04-01 11:23:10 | INFO    |   PC78MR-6                            DONE           1         YES       6,037
+2026-04-01 11:23:10 | INFO    |   PC78US-10                           DONE           0           —           —
+2026-04-01 11:23:10 | INFO    |   PC78US-11                           DONE           1         YES       6,943
+2026-04-01 11:23:10 | INFO    |   PC78US-8                            DONE           2         YES      10,183
+2026-04-01 11:23:10 | INFO    |   PC8000-11                           ERROR          0           —           —
+2026-04-01 11:23:10 | INFO    |   PC8000-6                            DONE           1         YES           4
+2026-04-01 11:23:10 | INFO    |   PC8000E-11                          ERROR          0           —           —
+2026-04-01 11:23:10 | INFO    |   PC800LC-8                           DONE           4         YES      22,107
+2026-04-01 11:23:10 | INFO    |   PC80MR-3                            DONE           1         YES       4,207
+2026-04-01 11:23:10 | INFO    |   PC88MR-10                           DONE           1         YES      10,135
+2026-04-01 11:23:10 | INFO    |   PC88MR-11                           ERROR          0           —           —
+2026-04-01 11:23:10 | INFO    |   PC88MR-8                            DONE           2         YES      14,208
+2026-04-01 11:23:10 | INFO    |   PC900LC-11                          DONE           2         YES      17,670
+2026-04-01 11:23:10 | INFO    |   SK815-5N                            ERROR          0           —           —
+2026-04-01 11:23:10 | INFO    |   WA100M-3                            ERROR          0           —           —
+2026-04-01 11:23:10 | INFO    |   WA100M-5                            DONE           1         YES       2,647
+2026-04-01 11:23:10 | INFO    |   WA100M-6                            DONE           1         YES       3,494
+2026-04-01 11:23:10 | INFO    |   WA1200-6                            DONE           0           —           —
+2026-04-01 11:23:10 | INFO    |   WA150-6                             DONE           1         YES       6,429
+2026-04-01 11:23:10 | INFO    |   WA200-5                             DONE           2         YES      14,057
+2026-04-01 11:23:10 | INFO    |   WA200-6                             DONE           2         YES      34,266
+2026-04-01 11:23:10 | INFO    |   WA200-7                             DONE           1         YES      19,128
+2026-04-01 11:23:10 | INFO    |   WA200-8                             DONE           1         YES      20,900
+2026-04-01 11:23:10 | INFO    |   WA200L-5                            DONE           1         YES       5,912
+2026-04-01 11:23:10 | INFO    |   WA200PTL-5                          DONE           1         YES       6,378
+2026-04-01 11:23:10 | INFO    |   WA200PZ-6                           DONE           2         YES      28,312
+2026-04-01 11:23:10 | INFO    |   WA250-5L                            DONE           1         YES       5,900
+2026-04-01 11:23:10 | INFO    |   WA250-6                             DONE           3         YES      41,070
+2026-04-01 11:23:10 | INFO    |   WA250PT-5L                          DONE           1         YES       5,461
+2026-04-01 11:23:10 | INFO    |   WA250PTL-5                          DONE           1         YES       5,426
+2026-04-01 11:23:10 | INFO    |   WA250PZ-6                           DONE           3         YES      38,545
+2026-04-01 11:23:10 | INFO    |   WA270-7                             DONE           2         YES      26,150
+2026-04-01 11:23:10 | INFO    |   WA270-8                             DONE           2         YES      43,881
+2026-04-01 11:23:10 | INFO    |   WA320-5L                            DONE           1         YES      11,194
+2026-04-01 11:23:10 | INFO    |   WA320-6                             DONE           6         YES      63,676
+2026-04-01 11:23:10 | INFO    |   WA320-7                             DONE           2         YES      32,366
+2026-04-01 11:23:10 | INFO    |   WA320-8                             DONE           2         YES      55,764
+2026-04-01 11:23:10 | INFO    |   WA320PT-5L                          DONE           1         YES       5,181
+2026-04-01 11:23:10 | INFO    |   WA320PZ-6                           DONE           5         YES      31,309
+2026-04-01 11:23:10 | INFO    |   WA380-5L                            DONE           1         YES       5,889
+2026-04-01 11:23:10 | INFO    |   WA380-6                             DONE           5         YES      52,589
+2026-04-01 11:23:10 | INFO    |   WA380-7                             DONE           2         YES      42,710
+2026-04-01 11:23:10 | INFO    |   WA380-8                             DONE           2         YES      97,636
+2026-04-01 11:23:10 | INFO    |   WA430-6                             DONE           5         YES      52,918
+2026-04-01 11:23:10 | INFO    |   WA450-6                             DONE           2         YES      15,117
+2026-04-01 11:23:10 | INFO    |   WA470-6                             DONE           8         YES      95,618
+2026-04-01 11:23:10 | INFO    |   WA470-7                             DONE           2         YES      65,453
+2026-04-01 11:23:10 | INFO    |   WA470-8                             DONE           2         YES      53,220
+2026-04-01 11:23:10 | INFO    |   WA475-10                            DONE           1         YES      38,868
+2026-04-01 11:23:10 | INFO    |   WA475-11                            DONE           2         YES      23,010
+2026-04-01 11:23:10 | INFO    |   WA480-6                             DONE           7         YES      40,987
+2026-04-01 11:23:10 | INFO    |   WA480-8                             DONE           2         YES      58,690
+2026-04-01 11:23:10 | INFO    |   WA485-11                            DONE           2         YES      26,296
+2026-04-01 11:23:10 | INFO    |   WA500-3                             DONE           3         YES      21,188
+2026-04-01 11:23:10 | INFO    |   WA500-3L                            DONE           1         YES       5,918
+2026-04-01 11:23:10 | INFO    |   WA500-3LK                           DONE           1         YES       6,714
+2026-04-01 11:23:10 | INFO    |   WA500-6                             DONE           5         YES      65,146
+2026-04-01 11:23:10 | INFO    |   WA500-7                             DONE           2         YES      43,980
+2026-04-01 11:23:10 | INFO    |   WA500-8                             DONE           2         YES      20,317
+2026-04-01 11:23:10 | INFO    |   WA50-6                              DONE           1         YES       3,702
+2026-04-01 11:23:10 | INFO    |   WA600-3A                            ERROR          0           —           —
+2026-04-01 11:23:10 | INFO    |   WA600-6                             DONE           4         YES      19,727
+2026-04-01 11:23:10 | INFO    |   WA600-8                             DONE           1         YES      64,590
+2026-04-01 11:23:10 | INFO    |   WA75-3H                             ERROR          0           —           —
+2026-04-01 11:23:10 | INFO    |   WA800-3                             DONE           1         YES      19,476
+2026-04-01 11:23:10 | INFO    |   WA800-8                             DONE           1         YES      29,363
+2026-04-01 11:23:10 | INFO    |   WA80-5                              DONE           1         YES       1,059
+2026-04-01 11:23:10 | INFO    |   WA80-6                              DONE           1         YES       3,415
+2026-04-01 11:23:10 | INFO    |   WA900-3                             DONE           1         YES      25,078
+2026-04-01 11:23:10 | INFO    |   WA900-8                             DONE           1         YES      30,976
+2026-04-01 11:23:10 | INFO    |   WA900L-3                            DONE           1         YES       8,056
+2026-04-01 11:23:10 | INFO    |   WB140-2N                            DONE           2         YES       4,384
+2026-04-01 11:23:10 | INFO    |   WB146PS-5                           DONE           1         YES       3,411
+2026-04-01 11:23:10 | INFO    |   WD600-6                             DONE           2         YES      41,018
+2026-04-01 11:23:10 | INFO    |   XT430-5                             DONE           1         YES      11,656
+2026-04-01 11:23:10 | INFO    |   XT465L-5                            DONE           1         YES       5,983
+2026-04-01 11:23:10 | INFO    | 
+2026-04-01 11:23:10 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 11:23:11 | INFO    |   SUMMARY
+2026-04-01 11:23:11 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 11:23:11 | INFO    |   Fully complete (done + files + parquet) : 238/295
+2026-04-01 11:23:11 | INFO    |   Needs re-scraping (error or never)      : 40/295
+2026-04-01 11:23:11 | INFO    |   Files on disk, parquet out of date      : 1/295
+2026-04-01 11:23:11 | INFO    | 
+2026-04-01 11:23:11 | INFO    | ======================================================================
+2026-04-01 13:43:08 | INFO    | ======================================================================
+2026-04-01 13:43:08 | INFO    | PAL PIPELINE AUDIT
+2026-04-01 13:43:08 | INFO    | ======================================================================
+2026-04-01 13:43:08 | INFO    | Loading data from all pipeline stages…
+2026-04-01 13:43:09 | INFO    | Loading parquet (may take a moment)…
+2026-04-01 13:44:08 | INFO    | 
+2026-04-01 13:44:08 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 13:44:08 | INFO    |   STAGE COUNTS
+2026-04-01 13:44:08 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 13:44:08 | INFO    |   Stage                                Count          
+2026-04-01 13:44:08 | INFO    |   1. Excel source models                 310
+2026-04-01 13:44:08 | INFO    |   2a. Scraper — done                     282  (91.0%)
+2026-04-01 13:44:08 | INFO    |   2b. Scraper — error                     25  (8.1%)
+2026-04-01 13:44:08 | INFO    |   2c. Scraper — never attempted            3  (1.0%)
+2026-04-01 13:44:08 | INFO    |   3.  Downloads — models with files      264  (85.2%)
+2026-04-01 13:44:08 | INFO    |   3.  Downloads — total xlsx files      1559
+2026-04-01 13:44:08 | INFO    |   4.  Parquet — models present           263  (84.8%)
+2026-04-01 13:44:08 | INFO    |   4.  Parquet — total rows            10,904,820
+2026-04-01 13:44:08 | INFO    | 
+2026-04-01 13:44:08 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 13:44:08 | INFO    |   GAP: Never attempted
+2026-04-01 13:44:08 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 13:44:08 | INFO    |   NEVER    960E-2K
+2026-04-01 13:44:08 | INFO    |   NEVER    HM460-6
+2026-04-01 13:44:08 | INFO    |   NEVER    PC365LC-11
+2026-04-01 13:44:08 | INFO    | 
+2026-04-01 13:44:08 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 13:44:08 | INFO    |   GAP: Scraper errors
+2026-04-01 13:44:08 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 13:44:08 | INFO    |   ERROR  D155AX-5A                            NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  D31EX-21A                            NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  D39PX-21A                            NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  D41P-6C                              NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  D71EXI-24                            NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  D71PXI-24                            NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  HM350-1L                             NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  PC2000-11E0                          NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  PC200LC-7L                           NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  PC228USLC-11                         NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  PC228USLC-3N                         NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  PC228USLC-3N0                        NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  PC290LC-8                            NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  PC3000-11                            NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  PC3000-6E0                           NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  PC5500-6A                            NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  PC7000-6E0                           NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  PC7000E-6                            NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  PC8000-11                            NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  PC8000E-11                           NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  PC88MR-11                            NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  SK815-5N                             NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  WA100M-3                             NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  WA600-3A                             NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    |   ERROR  WA75-3H                              NO FILES  |  NOT in parquet
+2026-04-01 13:44:08 | INFO    | 
+2026-04-01 13:44:08 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 13:44:09 | INFO    |   GAP: Marked done but no files on disk
+2026-04-01 13:44:09 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 13:44:09 | INFO    |   MISSING  D31PX-22
+2026-04-01 13:44:09 | INFO    |   MISSING  D85PXI-18
+2026-04-01 13:44:09 | INFO    |   MISSING  GD675-3E0
+2026-04-01 13:44:09 | INFO    |   MISSING  HB365LC-3
+2026-04-01 13:44:09 | INFO    |   MISSING  HD325-7
+2026-04-01 13:44:09 | INFO    |   MISSING  HD465-8
+2026-04-01 13:44:09 | INFO    |   MISSING  HD605-7E0
+2026-04-01 13:44:09 | INFO    |   MISSING  HD605-8
+2026-04-01 13:44:09 | INFO    |   MISSING  HM300-1
+2026-04-01 13:44:09 | INFO    |   MISSING  HM400-1
+2026-04-01 13:44:09 | INFO    |   MISSING  PC1250-8
+2026-04-01 13:44:09 | INFO    |   MISSING  PC210LCI-10
+2026-04-01 13:44:09 | INFO    |   MISSING  PC220LL-8
+2026-04-01 13:44:09 | INFO    |   MISSING  PC228USLC-8
+2026-04-01 13:44:09 | INFO    |   MISSING  PC230F-11
+2026-04-01 13:44:09 | INFO    |   MISSING  PC7000-11
+2026-04-01 13:44:09 | INFO    |   MISSING  PC78US-10
+2026-04-01 13:44:09 | INFO    |   MISSING  WA1200-6
+2026-04-01 13:44:09 | INFO    | 
+2026-04-01 13:44:09 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 13:44:09 | INFO    |   GAP: Files on disk but not in parquet
+2026-04-01 13:44:09 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 13:44:09 | INFO    |   NOT CONVERTED  GD955-7  (2 files)
+2026-04-01 13:44:09 | INFO    | 
+2026-04-01 13:44:09 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 13:44:09 | INFO    |   SUMMARY
+2026-04-01 13:44:09 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 13:44:09 | INFO    |   Fully complete (done + files + parquet) : 263/310
+2026-04-01 13:44:09 | INFO    |   Needs re-scraping (error or never)      : 28/310
+2026-04-01 13:44:09 | INFO    |   Files on disk, parquet out of date      : 1/310
+2026-04-01 13:44:09 | INFO    | 
+2026-04-01 13:44:09 | INFO    | ======================================================================
+2026-04-01 13:44:09 | INFO    | Writing Excel audit file → H:\PowerBI Reports\Parts by Machine\PAL_Pipeline_Audit.xlsx
+2026-04-01 13:44:09 | INFO    | Excel audit saved → H:\PowerBI Reports\Parts by Machine\PAL_Pipeline_Audit.xlsx
+2026-04-01 13:44:09 | INFO    | ======================================================================
+2026-04-01 14:08:53 | INFO    | ======================================================================
+2026-04-01 14:08:53 | INFO    | PAL PIPELINE AUDIT
+2026-04-01 14:08:53 | INFO    | ======================================================================
+2026-04-01 14:08:53 | INFO    | Loading data from all pipeline stages…
+2026-04-01 14:08:54 | INFO    | Loading parquet (may take a moment)…
+2026-04-01 14:10:03 | INFO    | 
+2026-04-01 14:10:03 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:10:03 | INFO    |   STAGE COUNTS
+2026-04-01 14:10:03 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:10:03 | INFO    |   Stage                                Count          
+2026-04-01 14:10:03 | INFO    |   1. Excel source models                 310
+2026-04-01 14:10:03 | INFO    |   2a. Scraper — done                     282  (91.0%)
+2026-04-01 14:10:03 | INFO    |   2b. Scraper — error                     25  (8.1%)
+2026-04-01 14:10:03 | INFO    |   2c. Scraper — never attempted            3  (1.0%)
+2026-04-01 14:10:03 | INFO    |   3.  Downloads — models with files      264  (85.2%)
+2026-04-01 14:10:03 | INFO    |   3.  Downloads — total xlsx files      1559
+2026-04-01 14:10:03 | INFO    |   4.  Parquet — models present           263  (84.8%)
+2026-04-01 14:10:03 | INFO    |   4.  Parquet — total rows            10,904,820
+2026-04-01 14:10:03 | INFO    | 
+2026-04-01 14:10:03 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:10:03 | INFO    |   GAP: Never attempted
+2026-04-01 14:10:03 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:10:03 | INFO    |   NEVER    960E-2K
+2026-04-01 14:10:03 | INFO    |   NEVER    HM460-6
+2026-04-01 14:10:03 | INFO    |   NEVER    PC365LC-11
+2026-04-01 14:10:03 | INFO    | 
+2026-04-01 14:10:03 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:10:03 | INFO    |   GAP: Scraper errors
+2026-04-01 14:10:03 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:10:03 | INFO    |   ERROR  D155AX-5A                            NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  D31EX-21A                            NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  D39PX-21A                            NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  D41P-6C                              NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  D71EXI-24                            NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  D71PXI-24                            NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  HM350-1L                             NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  PC2000-11E0                          NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  PC200LC-7L                           NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  PC228USLC-11                         NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  PC228USLC-3N                         NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  PC228USLC-3N0                        NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  PC290LC-8                            NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  PC3000-11                            NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  PC3000-6E0                           NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  PC5500-6A                            NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  PC7000-6E0                           NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  PC7000E-6                            NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  PC8000-11                            NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  PC8000E-11                           NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  PC88MR-11                            NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  SK815-5N                             NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  WA100M-3                             NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  WA600-3A                             NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    |   ERROR  WA75-3H                              NO FILES  |  NOT in parquet
+2026-04-01 14:10:03 | INFO    | 
+2026-04-01 14:10:03 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:10:03 | INFO    |   GAP: Marked done but no files on disk
+2026-04-01 14:10:03 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:10:03 | INFO    |   MISSING  D31PX-22
+2026-04-01 14:10:03 | INFO    |   MISSING  D85PXI-18
+2026-04-01 14:10:03 | INFO    |   MISSING  GD675-3E0
+2026-04-01 14:10:03 | INFO    |   MISSING  HB365LC-3
+2026-04-01 14:10:03 | INFO    |   MISSING  HD325-7
+2026-04-01 14:10:03 | INFO    |   MISSING  HD465-8
+2026-04-01 14:10:03 | INFO    |   MISSING  HD605-7E0
+2026-04-01 14:10:03 | INFO    |   MISSING  HD605-8
+2026-04-01 14:10:03 | INFO    |   MISSING  HM300-1
+2026-04-01 14:10:03 | INFO    |   MISSING  HM400-1
+2026-04-01 14:10:03 | INFO    |   MISSING  PC1250-8
+2026-04-01 14:10:03 | INFO    |   MISSING  PC210LCI-10
+2026-04-01 14:10:03 | INFO    |   MISSING  PC220LL-8
+2026-04-01 14:10:03 | INFO    |   MISSING  PC228USLC-8
+2026-04-01 14:10:03 | INFO    |   MISSING  PC230F-11
+2026-04-01 14:10:03 | INFO    |   MISSING  PC7000-11
+2026-04-01 14:10:03 | INFO    |   MISSING  PC78US-10
+2026-04-01 14:10:03 | INFO    |   MISSING  WA1200-6
+2026-04-01 14:10:03 | INFO    | 
+2026-04-01 14:10:03 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:10:03 | INFO    |   GAP: Files on disk but not in parquet
+2026-04-01 14:10:03 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:10:03 | INFO    |   NOT CONVERTED  GD955-7  (2 files)
+2026-04-01 14:10:04 | INFO    | 
+2026-04-01 14:10:04 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:10:04 | INFO    |   SUMMARY
+2026-04-01 14:10:04 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:10:04 | INFO    |   Fully complete (done + files + parquet) : 263/310
+2026-04-01 14:10:04 | INFO    |   Needs re-scraping (error or never)      : 28/310
+2026-04-01 14:10:04 | INFO    |   Files on disk, parquet out of date      : 1/310
+2026-04-01 14:10:04 | INFO    | 
+2026-04-01 14:10:04 | INFO    | ======================================================================
+2026-04-01 14:10:04 | INFO    | Writing Excel audit file → H:\PowerBI Reports\Parts by Machine\PAL_Pipeline_Audit.xlsx
+2026-04-01 14:12:36 | INFO    | ======================================================================
+2026-04-01 14:12:36 | INFO    | PAL PIPELINE AUDIT
+2026-04-01 14:12:36 | INFO    | ======================================================================
+2026-04-01 14:12:36 | INFO    | Loading data from all pipeline stages…
+2026-04-01 14:12:37 | INFO    | Loading parquet (may take a moment)…
+2026-04-01 14:13:34 | INFO    | 
+2026-04-01 14:13:34 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:13:34 | INFO    |   STAGE COUNTS
+2026-04-01 14:13:34 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:13:34 | INFO    |   Stage                                Count          
+2026-04-01 14:13:34 | INFO    |   1. Excel source models                 310
+2026-04-01 14:13:34 | INFO    |   2a. Scraper — done                     282  (91.0%)
+2026-04-01 14:13:34 | INFO    |   2b. Scraper — error                     25  (8.1%)
+2026-04-01 14:13:34 | INFO    |   2c. Scraper — never attempted            3  (1.0%)
+2026-04-01 14:13:34 | INFO    |   3.  Downloads — models with files      264  (85.2%)
+2026-04-01 14:13:34 | INFO    |   3.  Downloads — total xlsx files      1559
+2026-04-01 14:13:34 | INFO    |   4.  Parquet — models present           263  (84.8%)
+2026-04-01 14:13:34 | INFO    |   4.  Parquet — total rows            10,904,820
+2026-04-01 14:13:34 | INFO    | 
+2026-04-01 14:13:34 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:13:34 | INFO    |   GAP: Never attempted
+2026-04-01 14:13:34 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:13:34 | INFO    |   NEVER    960E-2K
+2026-04-01 14:13:34 | INFO    |   NEVER    HM460-6
+2026-04-01 14:13:34 | INFO    |   NEVER    PC365LC-11
+2026-04-01 14:13:34 | INFO    | 
+2026-04-01 14:13:34 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:13:34 | INFO    |   GAP: Scraper errors
+2026-04-01 14:13:34 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:13:34 | INFO    |   ERROR  D155AX-5A                            NO FILES  |  NOT in parquet
+2026-04-01 14:13:34 | INFO    |   ERROR  D31EX-21A                            NO FILES  |  NOT in parquet
+2026-04-01 14:13:34 | INFO    |   ERROR  D39PX-21A                            NO FILES  |  NOT in parquet
+2026-04-01 14:13:34 | INFO    |   ERROR  D41P-6C                              NO FILES  |  NOT in parquet
+2026-04-01 14:13:34 | INFO    |   ERROR  D71EXI-24                            NO FILES  |  NOT in parquet
+2026-04-01 14:13:34 | INFO    |   ERROR  D71PXI-24                            NO FILES  |  NOT in parquet
+2026-04-01 14:13:34 | INFO    |   ERROR  HM350-1L                             NO FILES  |  NOT in parquet
+2026-04-01 14:13:34 | INFO    |   ERROR  PC2000-11E0                          NO FILES  |  NOT in parquet
+2026-04-01 14:13:34 | INFO    |   ERROR  PC200LC-7L                           NO FILES  |  NOT in parquet
+2026-04-01 14:13:34 | INFO    |   ERROR  PC228USLC-11                         NO FILES  |  NOT in parquet
+2026-04-01 14:13:35 | INFO    |   ERROR  PC228USLC-3N                         NO FILES  |  NOT in parquet
+2026-04-01 14:13:35 | INFO    |   ERROR  PC228USLC-3N0                        NO FILES  |  NOT in parquet
+2026-04-01 14:13:35 | INFO    |   ERROR  PC290LC-8                            NO FILES  |  NOT in parquet
+2026-04-01 14:13:35 | INFO    |   ERROR  PC3000-11                            NO FILES  |  NOT in parquet
+2026-04-01 14:13:35 | INFO    |   ERROR  PC3000-6E0                           NO FILES  |  NOT in parquet
+2026-04-01 14:13:35 | INFO    |   ERROR  PC5500-6A                            NO FILES  |  NOT in parquet
+2026-04-01 14:13:35 | INFO    |   ERROR  PC7000-6E0                           NO FILES  |  NOT in parquet
+2026-04-01 14:13:35 | INFO    |   ERROR  PC7000E-6                            NO FILES  |  NOT in parquet
+2026-04-01 14:13:35 | INFO    |   ERROR  PC8000-11                            NO FILES  |  NOT in parquet
+2026-04-01 14:13:35 | INFO    |   ERROR  PC8000E-11                           NO FILES  |  NOT in parquet
+2026-04-01 14:13:35 | INFO    |   ERROR  PC88MR-11                            NO FILES  |  NOT in parquet
+2026-04-01 14:13:35 | INFO    |   ERROR  SK815-5N                             NO FILES  |  NOT in parquet
+2026-04-01 14:13:35 | INFO    |   ERROR  WA100M-3                             NO FILES  |  NOT in parquet
+2026-04-01 14:13:35 | INFO    |   ERROR  WA600-3A                             NO FILES  |  NOT in parquet
+2026-04-01 14:13:35 | INFO    |   ERROR  WA75-3H                              NO FILES  |  NOT in parquet
+2026-04-01 14:13:35 | INFO    | 
+2026-04-01 14:13:35 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:13:35 | INFO    |   GAP: Marked done but no files on disk
+2026-04-01 14:13:35 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:13:35 | INFO    |   MISSING  D31PX-22
+2026-04-01 14:13:35 | INFO    |   MISSING  D85PXI-18
+2026-04-01 14:13:35 | INFO    |   MISSING  GD675-3E0
+2026-04-01 14:13:35 | INFO    |   MISSING  HB365LC-3
+2026-04-01 14:13:35 | INFO    |   MISSING  HD325-7
+2026-04-01 14:13:35 | INFO    |   MISSING  HD465-8
+2026-04-01 14:13:35 | INFO    |   MISSING  HD605-7E0
+2026-04-01 14:13:35 | INFO    |   MISSING  HD605-8
+2026-04-01 14:13:35 | INFO    |   MISSING  HM300-1
+2026-04-01 14:13:35 | INFO    |   MISSING  HM400-1
+2026-04-01 14:13:35 | INFO    |   MISSING  PC1250-8
+2026-04-01 14:13:35 | INFO    |   MISSING  PC210LCI-10
+2026-04-01 14:13:35 | INFO    |   MISSING  PC220LL-8
+2026-04-01 14:13:35 | INFO    |   MISSING  PC228USLC-8
+2026-04-01 14:13:35 | INFO    |   MISSING  PC230F-11
+2026-04-01 14:13:35 | INFO    |   MISSING  PC7000-11
+2026-04-01 14:13:35 | INFO    |   MISSING  PC78US-10
+2026-04-01 14:13:35 | INFO    |   MISSING  WA1200-6
+2026-04-01 14:13:35 | INFO    | 
+2026-04-01 14:13:35 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:13:35 | INFO    |   GAP: Files on disk but not in parquet
+2026-04-01 14:13:35 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:13:35 | INFO    |   NOT CONVERTED  GD955-7  (2 files)
+2026-04-01 14:13:35 | INFO    | 
+2026-04-01 14:13:35 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:13:35 | INFO    |   SUMMARY
+2026-04-01 14:13:35 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:13:35 | INFO    |   Fully complete (done + files + parquet) : 263/310
+2026-04-01 14:13:35 | INFO    |   Needs re-scraping (error or never)      : 28/310
+2026-04-01 14:13:35 | INFO    |   Files on disk, parquet out of date      : 1/310
+2026-04-01 14:13:35 | INFO    | 
+2026-04-01 14:13:35 | INFO    | ======================================================================
+2026-04-01 14:13:35 | INFO    | Writing Excel audit file → H:\PowerBI Reports\Parts by Machine\PAL_Pipeline_Audit.xlsx
+2026-04-01 14:13:35 | INFO    | Excel audit saved → H:\PowerBI Reports\Parts by Machine\PAL_Pipeline_Audit.xlsx
+2026-04-01 14:13:35 | INFO    | ======================================================================
+2026-04-01 14:14:43 | INFO    | ======================================================================
+2026-04-01 14:14:43 | INFO    | PAL PIPELINE AUDIT
+2026-04-01 14:14:43 | INFO    | ======================================================================
+2026-04-01 14:14:43 | INFO    | Loading data from all pipeline stages…
+2026-04-01 14:14:44 | INFO    | Loading parquet (may take a moment)…
+2026-04-01 14:15:39 | INFO    | 
+2026-04-01 14:15:39 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:15:39 | INFO    |   STAGE COUNTS
+2026-04-01 14:15:39 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:15:39 | INFO    |   Stage                                Count          
+2026-04-01 14:15:39 | INFO    |   1. Excel source models                 310
+2026-04-01 14:15:39 | INFO    |   2a. Scraper — done                     282  (91.0%)
+2026-04-01 14:15:39 | INFO    |   2b. Scraper — error                     25  (8.1%)
+2026-04-01 14:15:39 | INFO    |   2c. Scraper — never attempted            3  (1.0%)
+2026-04-01 14:15:39 | INFO    |   3.  Downloads — models with files      264  (85.2%)
+2026-04-01 14:15:39 | INFO    |   3.  Downloads — total xlsx files      1559
+2026-04-01 14:15:39 | INFO    |   4.  Parquet — models present           263  (84.8%)
+2026-04-01 14:15:39 | INFO    |   4.  Parquet — total rows            10,904,820
+2026-04-01 14:15:39 | INFO    | 
+2026-04-01 14:15:39 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:15:39 | INFO    |   GAP: Never attempted
+2026-04-01 14:15:39 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:15:39 | INFO    |   NEVER    960E-2K
+2026-04-01 14:15:39 | INFO    |   NEVER    HM460-6
+2026-04-01 14:15:39 | INFO    |   NEVER    PC365LC-11
+2026-04-01 14:15:39 | INFO    | 
+2026-04-01 14:15:39 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:15:39 | INFO    |   GAP: Scraper errors
+2026-04-01 14:15:39 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:15:39 | INFO    |   ERROR  D155AX-5A                            NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  D31EX-21A                            NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  D39PX-21A                            NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  D41P-6C                              NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  D71EXI-24                            NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  D71PXI-24                            NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  HM350-1L                             NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  PC2000-11E0                          NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  PC200LC-7L                           NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  PC228USLC-11                         NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  PC228USLC-3N                         NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  PC228USLC-3N0                        NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  PC290LC-8                            NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  PC3000-11                            NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  PC3000-6E0                           NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  PC5500-6A                            NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  PC7000-6E0                           NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  PC7000E-6                            NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  PC8000-11                            NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  PC8000E-11                           NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  PC88MR-11                            NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  SK815-5N                             NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  WA100M-3                             NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  WA600-3A                             NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    |   ERROR  WA75-3H                              NO FILES  |  NOT in parquet
+2026-04-01 14:15:39 | INFO    | 
+2026-04-01 14:15:39 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:15:39 | INFO    |   GAP: Marked done but no files on disk
+2026-04-01 14:15:40 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:15:40 | INFO    |   MISSING  D31PX-22
+2026-04-01 14:15:40 | INFO    |   MISSING  D85PXI-18
+2026-04-01 14:15:40 | INFO    |   MISSING  GD675-3E0
+2026-04-01 14:15:40 | INFO    |   MISSING  HB365LC-3
+2026-04-01 14:15:40 | INFO    |   MISSING  HD325-7
+2026-04-01 14:15:40 | INFO    |   MISSING  HD465-8
+2026-04-01 14:15:40 | INFO    |   MISSING  HD605-7E0
+2026-04-01 14:15:40 | INFO    |   MISSING  HD605-8
+2026-04-01 14:15:40 | INFO    |   MISSING  HM300-1
+2026-04-01 14:15:40 | INFO    |   MISSING  HM400-1
+2026-04-01 14:15:40 | INFO    |   MISSING  PC1250-8
+2026-04-01 14:15:40 | INFO    |   MISSING  PC210LCI-10
+2026-04-01 14:15:40 | INFO    |   MISSING  PC220LL-8
+2026-04-01 14:15:40 | INFO    |   MISSING  PC228USLC-8
+2026-04-01 14:15:40 | INFO    |   MISSING  PC230F-11
+2026-04-01 14:15:40 | INFO    |   MISSING  PC7000-11
+2026-04-01 14:15:40 | INFO    |   MISSING  PC78US-10
+2026-04-01 14:15:40 | INFO    |   MISSING  WA1200-6
+2026-04-01 14:15:40 | INFO    | 
+2026-04-01 14:15:40 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:15:40 | INFO    |   GAP: Files on disk but not in parquet
+2026-04-01 14:15:40 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:15:40 | INFO    |   NOT CONVERTED  GD955-7  (2 files)
+2026-04-01 14:15:40 | INFO    | 
+2026-04-01 14:15:40 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:15:40 | INFO    |   SUMMARY
+2026-04-01 14:15:40 | INFO    | ──────────────────────────────────────────────────────────────────────
+2026-04-01 14:15:40 | INFO    |   Fully complete (done + files + parquet) : 263/310
+2026-04-01 14:15:40 | INFO    |   Needs re-scraping (error or never)      : 28/310
+2026-04-01 14:15:40 | INFO    |   Files on disk, parquet out of date      : 1/310
+2026-04-01 14:15:40 | INFO    | 
+2026-04-01 14:15:40 | INFO    | ======================================================================
+2026-04-01 14:15:40 | INFO    | Writing Excel audit file → H:\PowerBI Reports\Parts by Machine\PAL_Pipeline_Audit.xlsx
+2026-04-01 14:15:40 | INFO    | Excel audit saved → H:\PowerBI Reports\Parts by Machine\PAL_Pipeline_Audit.xlsx
+2026-04-01 14:15:40 | INFO    | ======================================================================

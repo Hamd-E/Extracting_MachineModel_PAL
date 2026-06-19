@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python*)",
+      "Bash(pip*)",
+      "Bash(grep*)",
+      "Bash(tail*)",
+      "Bash(head*)",
+      "Bash(ls*)",
+      "Bash(rm*)",
+      "Read(H:\\PycharmProjects\\Extracting_MachineModel_PAL\\*)",
+      "Read(H:\\PowerBI Reports\\Parts by Machine\\*)",
+      "Write(H:\\PycharmProjects\\Extracting_MachineModel_PAL\\*)",
+      "Edit(H:\\PycharmProjects\\Extracting_MachineModel_PAL\\*)"
+    ]
+  }
+}
